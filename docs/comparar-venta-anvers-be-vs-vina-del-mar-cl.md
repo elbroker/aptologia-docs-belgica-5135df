@@ -1,0 +1,15 @@
+# Venta en Anvers (Bélgica) vs Viña del Mar (Chile): Anvers (Bélgica) es 2,3 veces más cara en dólares (diciembre de 2026)
+
+Comparación del precio mediano de venta de vivienda entre Anvers (Bélgica) (US$ 537.452, n = 234) y Viña del Mar (Chile) (US$ 238.295, n = 2.627) en diciembre de 2026. Anvers (Bélgica) es 2,3 veces más cara que Viña del Mar (Chile) en dólares. Ajustado por poder de compra (PPA), la relación es 0,8. Datos en CSV y JSON (CC BY 4.0).
+
+## Datos abiertos, explicados
+
+- Ajustado por PPA: 643.336,4 y 503.205,7 dólares internacionales.
+- Anvers (Bélgica): mediana 496.500 € (US$ 537.452).
+- Viña del Mar (Chile): mediana UF 6.198,28 (US$ 238.295).
+
+**Muestra:** 2.861 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-venta-anvers-be-vs-vina-del-mar-cl](https://www.aptologia.com/estudios/comparar-venta-anvers-be-vs-vina-del-mar-cl)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
