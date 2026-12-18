@@ -1,0 +1,15 @@
+# Venta en Anvers (Bélgica) vs Saanich (Canadá): Saanich (Canadá) es 1,4 veces más cara en dólares (diciembre de 2026)
+
+Comparación del precio mediano de venta de vivienda entre Anvers (Bélgica) (US$ 537.452, n = 234) y Saanich (Canadá) (US$ 772.658, n = 396) en diciembre de 2026. Saanich (Canadá) es 1,4 veces más cara que Anvers (Bélgica) en dólares. Ajustado por poder de compra (PPA), la relación es 1,4. Datos en CSV y JSON (CC BY 4.0).
+
+## Qué dicen los datos
+
+- Anvers (Bélgica): mediana 496.500 € (US$ 537.452).
+- Saanich (Canadá): mediana C$ 1.099.450 (US$ 772.658).
+- Ajustado por PPA: 643.336,4 y 872.245,0 dólares internacionales.
+
+**Muestra:** 630 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-venta-anvers-be-vs-saanich-ca](https://www.aptologia.com/estudios/comparar-venta-anvers-be-vs-saanich-ca)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
